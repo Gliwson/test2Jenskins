@@ -1,9 +1,13 @@
 # test2Jenskins
 
-Projekt testowy do ćwiczeń z Jenkinsem/Git (cherry-pick) i Dockerem: moduł `demo` to prosta aplikacja
-Spring Boot 2.3 z klientem Spring Cloud Config.
+Demo Spring Boot 2.3 (Java 8) z Spring Cloud Config — projekt testowy pod Jenkinsa/CI.
 
-```bash
-./mvnw package
-CONFIG_SERVER_URI=http://host:8088 docker compose up --build   # port 8085
+## Uruchomienie
 ```
+mvn -B verify
+CONFIG_SERVER_URI=http://localhost:8888 java -jar demo/target/backend.jar
+docker compose up --build   # port 8085 -> 8080
+```
+Endpointy: `GET /`, `GET /two`.
+
+Uwaga: Spring Boot 2.3.3 / Hoxton.SR8 są EOL — zalecana aktualizacja.
