@@ -21,8 +21,7 @@ public class BackendApplication {
 
 	@GetMapping
 	public String get() {
-		return "He Word5557!2!" + springValue;
-		return "Cherry pick" + springValue;
+		return "Hello World " + springValue;
 	}
 
 	@GetMapping("/two")
@@ -30,13 +29,4 @@ public class BackendApplication {
 		return "Hello Word223!!";
 	}
 
-	@GetMapping("/two")
-	public String get3() {
-		return "Hello Word223!!";
-	}
-
-	@GetMapping("/two")
-	public String get4() {
-		return "Hello Word223!!";
-	}
 }

@@ -3,6 +3,9 @@ spring:
     name: backend
   cloud:
     config:
-      uri: http://62.171.158.167:8088
+      # Adres Spring Cloud Config Server; ustaw przez zmienną środowiskową CONFIG_SERVER_URI.
+      uri: ${CONFIG_SERVER_URI:http://localhost:8888}
+      # Bez serwera konfiguracji aplikacja startuje z application.yml.
+      fail-fast: false
   profiles:
     active: native
